@@ -1,0 +1,25 @@
+# ESP-IDF generated files
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock.old
+
+# Flash, monitor, and temporary artifacts
+*.bin
+*.elf
+*.map
+*.log
+*.pid
+/screen.jpg
+
+# Editor and operating-system metadata
+.vscode/
+.idea/
+.clangd/
+.DS_Store
+Thumbs.db
+
+# Python cache files
+__pycache__/
+*.py[cod]
